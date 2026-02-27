@@ -1,0 +1,162 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CareerVerse</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;0,9..144,700;0,9..144,900;1,9..144,400;1,9..144,700&family=Figtree:wght@300;400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <script>
+      // Keep the Tailwind CDN theme aligned with your original HTML files.
+      tailwind = window.tailwind || {}
+      tailwind.config = {
+        theme: {
+          extend: {
+            fontFamily: {
+              display: ['Fraunces', 'Georgia', 'serif'],
+              body: ['Figtree', 'sans-serif'],
+            },
+            colors: {
+              sand: {
+                50: '#fdfaf4',
+                100: '#f7f0e0',
+                200: '#eedfc0',
+                300: '#e2c98a',
+                400: '#d4ae5a',
+                500: '#c49535',
+                600: '#a87b27',
+                700: '#89621e',
+                800: '#6d4e1c',
+                900: '#3d2c10',
+              },
+              ink: {
+                50: '#f4f2ef',
+                100: '#e8e4dd',
+                200: '#cfc8bb',
+                300: '#b0a690',
+                400: '#8f8168',
+                500: '#736553',
+                600: '#5c5043',
+                700: '#433a31',
+                800: '#2c2620',
+                900: '#1a1710',
+              },
+              sage: {
+                50: '#f2f7f4',
+                100: '#e0ede5',
+                200: '#bdd8c8',
+                300: '#92bca4',
+                400: '#669c81',
+                500: '#4a8065',
+                600: '#3a6651',
+                700: '#2e5141',
+                800: '#264033',
+                900: '#1e3329',
+              },
+              coral: {
+                50: '#fff4f0',
+                100: '#ffe6de',
+                200: '#ffc9b7',
+                300: '#ffa287',
+                400: '#ff7254',
+                500: '#f4522a',
+                600: '#d43e1c',
+                700: '#ae3016',
+                800: '#8a2713',
+                900: '#702012',
+              },
+              violet: {
+                50: '#f5f3ff',
+                100: '#ede9fe',
+                200: '#ddd6fe',
+                300: '#c4b5fd',
+                400: '#a78bfa',
+                500: '#8b5cf6',
+                600: '#7c3aed',
+                700: '#6d28d9',
+                800: '#5b21b6',
+                900: '#4c1d95',
+              },
+              teal: {
+                50: '#f0fdfa',
+                100: '#ccfbf1',
+                200: '#99f6e4',
+                300: '#5eead4',
+                400: '#2dd4bf',
+                500: '#14b8a6',
+                600: '#0d9488',
+                700: '#0f766e',
+                800: '#115e59',
+                900: '#134e4a',
+              },
+            },
+            animation: {
+              'fade-up': 'fadeUp 0.7s ease forwards',
+              'fade-in': 'fadeIn 0.5s ease forwards',
+              'slide-right': 'slideRight 0.5s ease forwards',
+              float: 'float 6s ease-in-out infinite',
+              shimmer: 'shimmer 2.5s linear infinite',
+              'spin-slow': 'spin 12s linear infinite',
+              'pulse-soft': 'pulseSoft 3s ease-in-out infinite',
+              'scale-in': 'scaleIn 0.5s cubic-bezier(.34,1.56,.64,1) forwards',
+              'slide-up': 'slideUp 0.5s cubic-bezier(.16,1,.3,1) forwards',
+              pop: 'pop 0.4s cubic-bezier(.34,1.56,.64,1) forwards',
+              draw: 'draw 1s ease forwards',
+              'pulse-ring': 'pulseRing 2s ease-out infinite',
+            },
+            keyframes: {
+              fadeUp: {
+                from: { opacity: '0', transform: 'translateY(30px)' },
+                to: { opacity: '1', transform: 'translateY(0)' },
+              },
+              fadeIn: { from: { opacity: '0' }, to: { opacity: '1' } },
+              slideRight: {
+                from: { opacity: '0', transform: 'translateX(-30px)' },
+                to: { opacity: '1', transform: 'translateX(0)' },
+              },
+              float: {
+                '0%,100%': { transform: 'translateY(0)' },
+                '50%': { transform: 'translateY(-16px)' },
+              },
+              shimmer: {
+                '0%': { backgroundPosition: '-200% 0' },
+                '100%': { backgroundPosition: '200% 0' },
+              },
+              pulseSoft: {
+                '0%,100%': { opacity: '0.4' },
+                '50%': { opacity: '0.9' },
+              },
+              scaleIn: {
+                from: { opacity: '0', transform: 'scale(0.85)' },
+                to: { opacity: '1', transform: 'scale(1)' },
+              },
+              slideUp: {
+                from: { opacity: '0', transform: 'translateY(16px)' },
+                to: { opacity: '1', transform: 'translateY(0)' },
+              },
+              pop: {
+                from: { opacity: '0', transform: 'scale(0.7)' },
+                to: { opacity: '1', transform: 'scale(1)' },
+              },
+              draw: { from: { strokeDashoffset: '300' }, to: { strokeDashoffset: '0' } },
+              pulseRing: {
+                '0%': { transform: 'scale(1)', opacity: '0.6' },
+                '100%': { transform: 'scale(1.6)', opacity: '0' },
+              },
+            },
+          },
+        },
+      }
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

@@ -1,0 +1,11 @@
+import { Navigate } from 'react-router-dom'
+import { useAuth } from '../context/AuthContext.tsx'
+
+export default function PrivateRoute({ children }) {
+  const { isLoggedIn, loading } = useAuth()
+
+  if (loading) return null
+  if (!isLoggedIn) return <Navigate to="/login" replace />
+  return children
+}
+
